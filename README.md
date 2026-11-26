@@ -2,6 +2,8 @@
 
 A curated, documented archive of Google Colab / Jupyter notebooks — research prototypes, teaching materials, and analysis tools. Each project folder below has its own README describing what its notebooks do.
 
+Last updated: added a batch of recent agentic-AI teaching labs (Rise2040, BUSM7028 Lean LaunchPad), AI safety demos, financial-statement viewers, and fsQCA manuscript-reproduction code.
+
 Duplicate saves, autosave copies, and third-party reference notebooks (cloned example repos, course reference material) were excluded; only the most recent version of each notebook is kept.
 
 ## ⚠️ A note on sensitive-adjacent material
@@ -24,6 +26,12 @@ Two project areas below work with **synthetic** health-research data (pancreatic
 | [`hmc-accounting-pod/`](./hmc-accounting-pod) | 2 | HMC Accounting Pod — Notebooks for the HMC accounting project/pod (v1 and v2 iterations). |
 | [`trait-prediction-nlp/`](./trait-prediction-nlp) | 2 | Trait Prediction (NLP) — LLM- and NLP-based extraction and prediction of narrative/character traits from text ('Skwill' trait prediction). |
 | [`satellite-d2d-teaching/`](./satellite-d2d-teaching) | 1 | Satellite D2D Teaching Kit — Student-facing Colab simulation for the Satellite Direct-to-Device (D2D) connectivity project — companion to the MIT 2025 second-wave curriculum proposal. |
+| [`busm7028-lean-launchpad-agentic-venture-lab/`](./busm7028-lean-launchpad-agentic-venture-lab) | 7 | BUSM7028 Lean LaunchPad Agentic Venture Lab — Multi-agent LLM workbenches applying the Lean LaunchPad methodology for an entrepreneurship course; several iterations kept side by side (debugged, verbose, evidence-first, dashboard, queue-less). |
+| [`rise2040-agentic-finance-labs/`](./rise2040-agentic-finance-labs) | 4 | Rise2040 Agentic Finance Labs — Live multi-agent simulations for banking/accounting teaching scenarios (a credit-committee simulation, agentic accounting and banking assessment labs). |
+| [`financial-statements-viewers/`](./financial-statements-viewers) | 3 | Financial Statement Viewers — Pulling and viewing UK and US (SEC EDGAR) company financial statements and UK ESG scores. |
+| [`ai-agent-safety-demos/`](./ai-agent-safety-demos) | 2 | AI Agent Safety Demos — Short demonstrations of autonomous-agent failure modes (IoT-connected systems, a "rogue agent" scenario). |
+| [`fsqca-manuscript-reproduction/`](./fsqca-manuscript-reproduction) | 1 | JBIM fsQCA Manuscript Reproduction — Companion code reproducing the 729-case configurational analysis for the author's journal manuscript on cyber-attacks as archetypal narratives. |
+| [`openai-agents-sdk-quickstart/`](./openai-agents-sdk-quickstart) | 1 | OpenAI Agents SDK Quickstart — Minimal reference notebook for getting the OpenAI Agents SDK running. |
 
 ---
 Maintained by [@ssood](https://github.com/ssood)
